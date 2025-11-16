@@ -5,13 +5,9 @@
 <template>
    <!-- 一级路由出口 -->
     <router-view></router-view>
-    <div class="test">nnn</div>
 </template>
 
 <style scoped lang="scss">
-.test{
-  color:$sucColor;
-} 
 header {
   line-height: 1.5;
   max-height: 100vh;
