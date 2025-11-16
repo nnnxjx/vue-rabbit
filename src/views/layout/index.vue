@@ -3,16 +3,21 @@ import layoutHeader from './components/layoutHeader.vue';
 import layoutNav from './components/layoutNav.vue';
 import layoutFooter from './components/layoutFooter.vue';
 import layoutFixed from './components/layoutFixed.vue';
+import { useCatgoryStore } from '@/stores/category';
   defineOptions({
     name:"layoutIndex"
   })
+
+  const categoryStore=useCatgoryStore()
+  //获取分类数据
+  categoryStore.getCategory()
 </script>
 
 <template>
   <div>
     <layoutFixed></layoutFixed>
+       <layoutNav></layoutNav>
     <layoutHeader></layoutHeader>
-    <layoutNav></layoutNav>
     <!-- 二级路由出口 -->
      <router-view></router-view>
      <layoutFooter></layoutFooter>

@@ -1,9 +1,20 @@
-<script setup >
-  defineOptions({
-    name:"homeIndex"
-  })
+<script setup>
+defineOptions({
+  name:'homeIndex'
+})
+import HomeCategory from './components/homeCategory.vue'
+import HomeBanner from './components/homeBanner.vue'
+import HomeNew from './components/homeNew.vue'
+import HomeHot from './components/homeHot.vue'
+import homeProduct from './components/homeProduct.vue'
 </script>
 
 <template>
-  <div>我是home页面</div>
+  <div class="container">
+    <HomeCategory />
+    <HomeBanner />
+  </div>
+  <HomeNew />
+  <HomeHot />
+  <homeProduct />
 </template>
