@@ -7,9 +7,10 @@ export const lazyPlugin={
   mounted(el,binding){
     //el:指令绑定的元素 img元素
     //binding:binding.value 指令对应的表达式的值 图片url
+
     //设定一个观察者，观察到对象出视口或者进入视口都会调用回调函数
 
-    //解构获取stop方法
+    //解构获取stop方法，可以停止观察者
    const {stop}=useIntersectionObserver(
       el,([{isIntersecting}]) => {
     if(isIntersecting){

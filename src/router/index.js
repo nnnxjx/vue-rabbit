@@ -12,7 +12,7 @@ const router = createRouter({
   routes: [
       {path:'/',component:Layout,
         children:[
-          {path:'category',component:Category},
+          {path:'category/:id',component:Category},
           {path:'',component:Home}
         ]
       },

@@ -4,6 +4,16 @@ import httpInstance from "@/utils/http"
 export const getBannerAPI=(distributionSite)=>{
   return httpInstance({
     url:"/home/banner",
-    distributionSite
+    params:{
+      distributionSite
+    }
+  })
+}
+
+
+//获取商品的数据
+export const getGoodsAPI=()=>{
+  return httpInstance({
+    url:'/home/goods'
   })
 }
