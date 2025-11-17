@@ -19,7 +19,8 @@ import { useCatgoryStore } from '@/stores/category';
        <layoutNav></layoutNav>
     <layoutHeader></layoutHeader>
     <!-- 二级路由出口 -->
-     <router-view></router-view>
+     <!-- <router-view :key="$route.params.id"></router-view> -->
+      <router-view></router-view>
      <layoutFooter></layoutFooter>
   </div>
 </template>

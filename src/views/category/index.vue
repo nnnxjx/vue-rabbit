@@ -1,32 +1,13 @@
 <script setup>
 import GoodsItem from '../home/components/GoodsItem.vue';
-import { getCategoryAPI } from '@/apis/category';
-import { useRoute } from 'vue-router';
-import {ref} from 'vue'
-import { getBannerAPI } from '@/apis/home';
+import { useBanner } from './composables/useBanner';
+import { useCategory } from './composables/useCategory';
 defineOptions({
   name:'CategoryIndex'
 })
-//获取数据
-const categoryData=ref({})
-const bannerList=ref([])
 
-const route=useRoute()
-//定义获取分类的函数
-const getCategory=async()=>{
-  const res=await getCategoryAPI(route.params.id)
-  // console.log(res);
-  categoryData.value=res.result
-}
-//获取轮播图数据的函数
-const getBanner=async()=>{
-  const res=await getBannerAPI(2)
-  // console.log(res);
-  bannerList.value=res.result
-}
-
-getCategory()
-getBanner()
+const {bannerList} =useBanner()
+const {categoryData}=useCategory()
 </script>
 
 <template>
